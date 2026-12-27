@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Best Friend 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Hey, my dear koji! 💗</h1>
+
+    <p>
+        I made something special just for you.
+        Because u deserve all the happiness
+        in the world! 🌷
+    </p>
+
+    
+<section class="quiz" id="quiz">
+
+    <h2>Unlock Your Secret Letter 💌</h2>
+    <p>Answer these 3 questions first! 🎀</p>
+
+    <!-- QUESTION 1 -->
+    <div id="q1">
+        <h3>1. What is my fav nickname for u? 💗</h3>
+
+        <button class="option" onclick="answer1(false)">khoti 👑</button>
+        <button class="option" onclick="answer1(true)">Koji 🌷</button>
+        <button class="option" onclick="answer1(false)">kaamwali 🦋</button>
+        <p id="msg1"></p>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div id="q2" hidden>
+        <h3>2. Do u like me? 🥺💗</h3>
+
+        <button class="option" onclick="answer2()">YESSS 💕</button>
+        <button class="option" onclick="answer2()">NO 🙄</button>
+        <p id="msg2"></p>
+    </div>
+
+    <!-- QUESTION 3 -->
+    <div id="q3" hidden>
+        <h3>3. Mujhe jhumke pehen k dikhaogi? 🥹💜</h3>
+
+        <button class="option" onclick="answer3(true)">Yesss 🎀</button>
+        <button class="option" onclick="answer3(false)">Nooo 🙄</button>
+        <p id="msg3"></p>
+    </div>
+
+</section>
+
+<script>
+
+function answer1(correct) {
+
+    if (correct) {
+        document.getElementById("msg1").innerHTML =
+        "YAYYY! You know me! 💗";
+
+        document.getElementById("q1").hidden = true;
+        document.getElementById("q2").hidden = false;
+
+    } else {
+        document.getElementById("msg1").innerHTML =
+        "Wronggg! Try again meri jaan! 😭💜";
+    }
+}
+
+function answer2() {
+
+    document.getElementById("msg2").innerHTML =
+    "Hehe, I knew it! The answer is YESSS! 💗";
+
+    document.getElementById("q2").hidden = true;
+    document.getElementById("q3").hidden = false;
+
+}
+
+function answer3(yes) {
+
+    if (yes) {
+
+        document.getElementById("msg3").innerHTML =
+        "OMGGG! YOU PASSED! LOVE YOUUU! 💗";
+
+        document.getElementById("quiz").hidden = true;
+
+        document.getElementById("letter").hidden = false;
+
+    } else {
+
+        document.getElementById("msg3").innerHTML =
+        "NOOO! Letter is still locked! Try again! 😭💜";
+
+    }
+}
+
+</script>
+
+
+    <div id="letter" hidden>
+        <h2>My gandi bachi! 💕</h2>
+
+        <p>
+            I just want u to know how special u are.
+            Thank u for being part of my life.
+            You make ordinary days brighter
+            I'm so lucky to have you.i hope life is gentle w u even on the days when 
+          when i cannot be there.If I had to choose my favourite memories!i
+          know so many of them would have you in them🌸I hope beautiful things happen to u and when they do
+          I hope u can believe the u are worthy of every single one of them.i hope u learn to love urself as much as i love u
+         🌸
+        </p>
+
+        <h2>Love youuu! 💗</h2>
+    </div>
+
+</body>
+</html>
+
+<div class="hearts">
+    <span>💗</span>
+    <span>💕</span>
+    <span>💖</span>
+    <span>🌸</span>
+    <span>💗</span>
+    <span>🦋</span>
+</div>
+
+<section class="reasons">
+
+    <h2>10 things i like about u 💗</h2>
+
+    <div class="reason">🌷 bcz u r u</div>
+    <div class="reason">🦋 bcz u r so beautiful</div>
+    <div class="reason">💕 ur so caring</div>
+    <div class="reason">✨ ur smile wallahhh</div>
+    <div class="reason">🌷 apka mujhe dantna aur jealous hna </div>
+    <div class="reason">💖 apki zulfein</div>
+    <div class="reason">🎀 apki ankhein</div>
+    <div class="reason">🌙 apki awaaz</div>
+    <div class="reason">💗 apki cooking yummm</div>
+    <div class="reason">🧸 10 kafi ho skti kia?apke liye tu kitaab likh dun</div>
+
+</section>

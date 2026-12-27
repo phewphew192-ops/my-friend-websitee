@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #fce4ec,
+        #eadcff,
+        #ffd6e7
+    );
+    font-family: sans-serif;
+    color: #765080;
+    text-align: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+h1, h2 {
+    color: #a64d91;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 30px 0;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+button {
+    background: linear-gradient(
+        135deg,
+        #e9a4d0,
+        #b58add
+    );
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 25px;
+}
+
+#letter {
+    background: #fff7fc;
+    padding: 25px;
+    margin: 35px 5px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #d9b5e8;
+    animation: appear 1s ease;
+}
+
+#letter h2 {
+    color: #b45caa;
+}
+
+#letter p {
+    color: #765080;
+}
+
+.reasons {
+    margin-top: 45px;
+    padding: 20px;
+}
+
+.reasons h2 {
+    color: #a64d91;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.reason {
+    background: #fff7fc;
+    padding: 17px;
+    margin: 12px 0;
+    border-radius: 18px;
+    color: #9861a5;
+    font-size: 17px;
+    box-shadow: 0 3px 12px #e5c3eb;
+}
+
+.reason:active {
+    transform: scale(0.96);
+}
+
+.memories {
+    margin-top: 45px;
+    padding: 20px;
+}
+
+.photo-card {
+    background: #fff7fc;
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px #d9b5e8;
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.photo-card p {
+    color: #9861a5;
+    margin-top: 15px;
+}
+
+.hearts span {
+    position: absolute;
+    bottom: -50px;
+    font-size: 25px;
+    animation: float 8s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% { opacity: 1; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
